@@ -3,10 +3,6 @@
 React, Vite, TypeScript 기반으로 만든 픽셀 스타일 오목 프로젝트입니다.  
 자유룰과 렌주룰, CPU 대전과 GPT 대전, 결과 모달, 픽셀 애니메이션, 룰 안내 페이지까지 포함되어 있습니다.
 
-## 배포 링크
-
-- 서비스 URL: [https://omok-pi.vercel.app](https://omok-pi.vercel.app)
-
 ## 기술 스택
 
 - `React`
