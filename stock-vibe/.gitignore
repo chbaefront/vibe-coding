@@ -1,0 +1,10 @@
+.venv/
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+.pytest_cache/
+*.pyc
+data/*.csv
+data/*.json
+!data/.gitkeep
+stock_vibe/data/

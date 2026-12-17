@@ -1,0 +1,24 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies & Build artifacts
+node_modules/
+dist/
+dist-electron/
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+*.pyc
+*.tsbuildinfo
+target/
+test-results/
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
